@@ -1,7 +1,7 @@
 import { test,expect } from '@playwright/test'
 import data from '../util/logincredendial.json' with {type:'json'}
 import { Loginpage } from '../pages/loginpage'
-import { Productpage } from '../pages/productpage'
+import { Productpage } from '../pages/addtocartpage'
 import { Productpurchase } from '../pages/productpurchasepage'
 import data1 from '../util/productpurchacecredentials.json' with {type:'json'}
 

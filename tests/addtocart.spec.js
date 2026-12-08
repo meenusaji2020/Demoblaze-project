@@ -6,7 +6,6 @@ import { Productpage } from '../pages/addtocartpage'
 test('Login with valid credentials -> Select a product -> Add to Cart -> Click ok on the popup',async({page})=>{
     const usernamevalue=data.validusername
     const passwordvalue=data.validpassword
-    
     const login=new Loginpage(page)
     const productpage=new Productpage(page)
     await login.navigatetoapplication()
